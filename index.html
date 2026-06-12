@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>for you ♡</title>
+  <meta name="description" content="a little cute website made with love for your birthday." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- floating hearts background -->
+  <div class="hearts-bg" id="heartsBg" aria-hidden="true"></div>
+
+  <!-- music control -->
+  <button class="music-toggle" id="musicToggle" aria-label="putar / hentikan musik">
+    <span class="note">♪</span>
+  </button>
+
+  <div class="app" id="app">
+
+    <!-- ============ 1. NAME ============ -->
+    <section class="screen active" data-screen="name">
+      <div class="screen-inner">
+        <div class="cat-wrap big" data-cat="normal"></div>
+        <h1 class="title">hi, pretty 🫶<br/>tulis nama kamu dulu yaa</h1>
+        <input type="text" id="nameInput" class="name-input" placeholder="nama kamu..." autocomplete="off" maxlength="20" />
+        <button class="btn solid" id="nameBtn">lanjut &lt;3</button>
+      </div>
+    </section>
+
+    <!-- ============ 2. ENVELOPE ============ -->
+    <section class="screen" data-screen="envelope">
+      <div class="screen-inner">
+        <h2 class="title sm">ada sesuatu untukmu, <span id="envName">kamu</span> 🤍</h2>
+
+        <div class="envelope" id="envelope">
+          <div class="env-base"></div>
+          <div class="env-letter">
+            <span class="env-heart">♡</span>
+          </div>
+          <div class="pocket"></div>
+          <div class="flap"></div>
+        </div>
+
+        <button class="btn solid" id="openBtn">buka amplop &lt;3</button>
+      </div>
+    </section>
+
+    <!-- ============ 3. LETTER ============ -->
+    <section class="screen" data-screen="letter">
+      <div class="screen-inner letter-inner">
+        <h2 class="title">Pesan Untukmu, <span id="letterName">kamu</span> 🤍🩵</h2>
+        <div class="letter-quote">
+          <p id="letterText"></p>
+        </div>
+        <button class="btn solid" data-go="name">Kembali ke Awal</button>
+      </div>
+    </section>
+
+  </div>
+
+  <audio id="bgm" loop preload="auto">
+    <source src="song.mp3" type="audio/mpeg" />
+  </audio>
+
+  <script src="script.js"></script>
+</body>
+</html>
